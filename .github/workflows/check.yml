@@ -2,7 +2,7 @@ name: Check Hardware floor-1 units
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 concurrency:
