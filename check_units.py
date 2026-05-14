@@ -73,14 +73,14 @@ def notify_ntfy(
     if not topic:
         print(f"[dry-run notify] {title}\n{body}\n", file=sys.stderr)
         return
-    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
     headers = {
         "Title": title,
         "Tags": tags,
         "Click": FLOOR_PLANS_URL,
         "Priority": priority,
     }
-    token = os.environ.get("NTFY_TOKEN")
+    token = os.environ.get("NTFY_TOKEN") or None
     if token:
         headers["Authorization"] = f"Bearer {token}"
     try:
