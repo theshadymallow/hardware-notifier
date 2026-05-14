@@ -1,8 +1,9 @@
 # Hardware Apartments — floor-1 listing notifier
 
-Polls Hardware District's SightMap feed every 15 minutes and pushes a phone
+Polls Hardware District's SightMap feed every hour and pushes a phone
 notification (via [ntfy.sh](https://ntfy.sh)) when a floor-1 unit is newly
-listed or its price changes.
+listed or its price changes. Also sends a silent (min-priority) heartbeat
+on every no-change run so you can confirm the workflow is still alive.
 
 ## What it watches
 

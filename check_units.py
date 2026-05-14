@@ -6,7 +6,6 @@ from __future__ import annotations
 import json
 import os
 import sys
-import time
 from pathlib import Path
 from typing import Any
 
@@ -58,16 +57,18 @@ def load_snapshot() -> dict[str, Any]:
 
 
 def save_snapshot(units: dict[str, Any]) -> None:
-    payload = {
-        "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "units": units,
-    }
+    payload = {"units": units}
     tmp = SNAPSHOT_PATH.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
     tmp.replace(SNAPSHOT_PATH)
 
 
-def notify_ntfy(title: str, body: str) -> None:
+def notify_ntfy(
+    title: str,
+    body: str,
+    priority: str = "default",
+    tags: str = "house",
+) -> None:
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
         print(f"[dry-run notify] {title}\n{body}\n", file=sys.stderr)
@@ -75,9 +76,9 @@ def notify_ntfy(title: str, body: str) -> None:
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
     headers = {
         "Title": title,
-        "Tags": "house",
+        "Tags": tags,
         "Click": FLOOR_PLANS_URL,
-        "Priority": "default",
+        "Priority": priority,
     }
     token = os.environ.get("NTFY_TOKEN")
     if token:
@@ -159,6 +160,20 @@ def main() -> int:
     for title, body in events:
         print(f"NOTIFY: {title} — {body}", file=sys.stderr)
         notify_ntfy(title, body)
+
+    if not events and not first_run:
+        heartbeat_title = f"OK · {len(current)} floor-1 unit{'s' if len(current) != 1 else ''} listed"
+        heartbeat_body = (
+            ", ".join(
+                f"#{u['unit_number']} {u.get('display_price') or ''}".strip()
+                for u in current.values()
+            )
+            or "none currently listed"
+        )
+        print(f"HEARTBEAT: {heartbeat_title} — {heartbeat_body}", file=sys.stderr)
+        notify_ntfy(
+            heartbeat_title, heartbeat_body, priority="min", tags="white_check_mark"
+        )
 
     save_snapshot(current)
     print(
