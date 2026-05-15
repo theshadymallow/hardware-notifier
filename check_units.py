@@ -91,7 +91,7 @@ def notify_ntfy(
             timeout=15,
         )
         r.raise_for_status()
-    except requests.RequestException as exc:
+    except Exception as exc:
         print(f"WARN: ntfy push failed: {exc}", file=sys.stderr)
 
 
@@ -145,17 +145,30 @@ def main() -> int:
                 continue
             prev = previous[uid]
             if unit.get("price") != prev.get("price"):
-                direction = (
-                    "↓" if (unit.get("price") or 0) < (prev.get("price") or 0)
-                    else "↑"
-                )
+                went_down = (unit.get("price") or 0) < (prev.get("price") or 0)
+                kind = "Price drop" if went_down else "Price increase"
                 events.append(
                     (
-                        f"Price {direction} Unit {unit.get('unit_number')}: "
-                        f"{prev.get('display_price')} → {unit.get('display_price')}",
-                        format_unit(unit),
+                        f"{kind}: Unit {unit.get('unit_number')}",
+                        f"{prev.get('display_price')} -> {unit.get('display_price')} "
+                        f"· {format_unit(unit)}",
                     )
                 )
+
+        for uid, prev in previous.items():
+            if uid in current:
+                continue
+            events.append(
+                (
+                    f"No longer listed: Unit {prev.get('unit_number')}",
+                    f"was {prev.get('display_price')} · {prev.get('area') or '?'} sqft"
+                    + (
+                        f" · had been {prev.get('display_available_on')}"
+                        if prev.get("display_available_on")
+                        else ""
+                    ),
+                )
+            )
 
     for title, body in events:
         print(f"NOTIFY: {title} — {body}", file=sys.stderr)
