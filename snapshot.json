@@ -36,6 +36,18 @@
       "total_display_price": "$3,729.00 - $3,759.00",
       "unit_number": "035"
     },
+    "309565": {
+      "area": 1700,
+      "available_on": "2026-07-19",
+      "building": "West",
+      "display_available_on": "Available Jul 19th",
+      "display_price": "$3,499.00",
+      "floor_id": "5803",
+      "floor_plan_id": "715522",
+      "price": 3499,
+      "total_display_price": "$3,849.00 - $3,879.00",
+      "unit_number": "038"
+    },
     "309592": {
       "area": 2183,
       "available_on": "2026-08-04",
@@ -47,18 +59,6 @@
       "price": 6717,
       "total_display_price": "$7,067.00 - $7,097.00",
       "unit_number": "076"
-    },
-    "309972": {
-      "area": 2136,
-      "available_on": "2026-08-03",
-      "building": "East",
-      "display_available_on": "Available Aug 3rd",
-      "display_price": "$6,999.00",
-      "floor_id": "5803",
-      "floor_plan_id": "715471",
-      "price": 6999,
-      "total_display_price": "$7,349.00 - $7,379.00",
-      "unit_number": "103"
     }
   }
 }
