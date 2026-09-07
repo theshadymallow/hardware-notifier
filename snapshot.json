@@ -64,7 +64,7 @@
       "area": 1409,
       "available_on": "2026-09-07",
       "building": "East",
-      "display_available_on": "Available Sep 7th",
+      "display_available_on": "Available Now",
       "display_price": "$3,099.00",
       "floor_id": "5803",
       "floor_plan_id": "715484",
@@ -86,7 +86,7 @@
     },
     "309592": {
       "area": 2183,
-      "available_on": "2026-09-06",
+      "available_on": "2026-09-07",
       "building": "East",
       "display_available_on": "Available Now",
       "display_price": "$5,199.00",
