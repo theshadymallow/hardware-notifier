@@ -89,11 +89,11 @@
       "available_on": "2026-09-12",
       "building": "East",
       "display_available_on": "Available Now",
-      "display_price": "$5,099.00",
+      "display_price": "$4,999.00",
       "floor_id": "5803",
       "floor_plan_id": "715481",
-      "price": 5099,
-      "total_display_price": "$5,449.00 - $5,479.00",
+      "price": 4999,
+      "total_display_price": "$5,349.00 - $5,379.00",
       "unit_number": "076"
     }
   }
