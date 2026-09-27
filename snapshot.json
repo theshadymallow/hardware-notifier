@@ -16,7 +16,7 @@
       "area": 865,
       "available_on": "2026-09-27",
       "building": "West",
-      "display_available_on": "Available Sep 27th",
+      "display_available_on": "Available Now",
       "display_price": "$2,599.00",
       "floor_id": "5803",
       "floor_plan_id": "715514",
@@ -50,7 +50,7 @@
     },
     "309564": {
       "area": 1700,
-      "available_on": "2026-09-26",
+      "available_on": "2026-09-27",
       "building": "West",
       "display_available_on": "Available Now",
       "display_price": "$3,399.00",
@@ -62,7 +62,7 @@
     },
     "309576": {
       "area": 1409,
-      "available_on": "2026-09-26",
+      "available_on": "2026-09-27",
       "building": "East",
       "display_available_on": "Available Now",
       "display_price": "$2,799.00",
@@ -86,7 +86,7 @@
     },
     "309592": {
       "area": 2183,
-      "available_on": "2026-09-26",
+      "available_on": "2026-09-27",
       "building": "East",
       "display_available_on": "Available Now",
       "display_price": "$4,899.00",
