@@ -9,7 +9,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715519",
       "price": 3249,
-      "total_display_price": "$3,599.00 - $3,629.00",
+      "total_display_price": "$3,599.00 - $3,649.00",
       "unit_number": "005"
     },
     "309534": {
@@ -21,7 +21,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715514",
       "price": 2599,
-      "total_display_price": "$2,949.00 - $2,979.00",
+      "total_display_price": "$2,949.00 - $2,999.00",
       "unit_number": "006"
     },
     "309547": {
@@ -33,7 +33,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715518",
       "price": 3339,
-      "total_display_price": "$3,689.00 - $3,719.00",
+      "total_display_price": "$3,689.00 - $3,739.00",
       "unit_number": "019"
     },
     "309556": {
@@ -45,7 +45,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715514",
       "price": 2399,
-      "total_display_price": "$2,749.00 - $2,779.00",
+      "total_display_price": "$2,749.00 - $2,799.00",
       "unit_number": "028"
     },
     "309564": {
@@ -57,7 +57,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715522",
       "price": 3399,
-      "total_display_price": "$3,749.00 - $3,779.00",
+      "total_display_price": "$3,749.00 - $3,799.00",
       "unit_number": "036"
     },
     "309576": {
@@ -69,7 +69,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715484",
       "price": 2749,
-      "total_display_price": "$3,099.00 - $3,129.00",
+      "total_display_price": "$3,099.00 - $3,149.00",
       "unit_number": "056"
     },
     "309585": {
@@ -81,7 +81,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715479",
       "price": 3999,
-      "total_display_price": "$4,349.00 - $4,379.00",
+      "total_display_price": "$4,349.00 - $4,399.00",
       "unit_number": "065"
     },
     "309592": {
@@ -93,7 +93,7 @@
       "floor_id": "5803",
       "floor_plan_id": "715481",
       "price": 4899,
-      "total_display_price": "$5,249.00 - $5,279.00",
+      "total_display_price": "$5,249.00 - $5,299.00",
       "unit_number": "076"
     }
   }
