@@ -14,7 +14,7 @@
     },
     "309534": {
       "area": 865,
-      "available_on": "2026-10-01",
+      "available_on": "2026-10-02",
       "building": "West",
       "display_available_on": "Available Now",
       "display_price": "$2,599.00",
@@ -38,7 +38,7 @@
     },
     "309556": {
       "area": 865,
-      "available_on": "2026-10-01",
+      "available_on": "2026-10-02",
       "building": "West",
       "display_available_on": "Available Now",
       "display_price": "$2,399.00",
@@ -50,7 +50,7 @@
     },
     "309564": {
       "area": 1700,
-      "available_on": "2026-10-01",
+      "available_on": "2026-10-02",
       "building": "West",
       "display_available_on": "Available Now",
       "display_price": "$3,399.00",
@@ -62,7 +62,7 @@
     },
     "309576": {
       "area": 1409,
-      "available_on": "2026-10-01",
+      "available_on": "2026-10-02",
       "building": "East",
       "display_available_on": "Available Now",
       "display_price": "$2,749.00",
@@ -86,7 +86,7 @@
     },
     "309592": {
       "area": 2183,
-      "available_on": "2026-10-01",
+      "available_on": "2026-10-02",
       "building": "East",
       "display_available_on": "Available Now",
       "display_price": "$4,899.00",
