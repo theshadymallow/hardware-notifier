@@ -12,6 +12,18 @@
       "total_display_price": "$2,635.00 - $2,715.00",
       "unit_number": "006"
     },
+    "309558": {
+      "area": 1325,
+      "available_on": "2026-11-14",
+      "building": "West",
+      "display_available_on": "Available Now",
+      "display_price": "$2,697.00",
+      "floor_id": "5803",
+      "floor_plan_id": "18965",
+      "price": 2697,
+      "total_display_price": "$3,047.00 - $3,127.00",
+      "unit_number": "030"
+    },
     "309559": {
       "area": 1529,
       "available_on": "2027-02-05",
