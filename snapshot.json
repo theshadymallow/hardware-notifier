@@ -1,5 +1,17 @@
 {
   "units": {
+    "309534": {
+      "area": 865,
+      "available_on": "2026-12-16",
+      "building": "West",
+      "display_available_on": "Available Now",
+      "display_price": "$2,170.00",
+      "floor_id": "5803",
+      "floor_plan_id": "715514",
+      "price": 2170,
+      "total_display_price": "$2,520.00 - $2,600.00",
+      "unit_number": "006"
+    },
     "309551": {
       "area": 1529,
       "available_on": "2027-01-17",
