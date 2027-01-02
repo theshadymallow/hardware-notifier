@@ -2,7 +2,7 @@
   "units": {
     "309534": {
       "area": 865,
-      "available_on": "2027-01-01",
+      "available_on": "2027-01-02",
       "building": "West",
       "display_available_on": "Available Now",
       "display_price": "$2,170.00",
@@ -26,19 +26,19 @@
     },
     "309555": {
       "area": 1529,
-      "available_on": "2027-01-01",
+      "available_on": "2027-01-02",
       "building": "West",
       "display_available_on": "Available Now",
-      "display_price": "$3,296.00",
+      "display_price": "$3,321.00",
       "floor_id": "5803",
       "floor_plan_id": "715519",
-      "price": 3296,
-      "total_display_price": "$3,646.00 - $3,726.00",
+      "price": 3321,
+      "total_display_price": "$3,671.00 - $3,751.00",
       "unit_number": "027"
     },
     "309558": {
       "area": 1325,
-      "available_on": "2027-01-01",
+      "available_on": "2027-01-02",
       "building": "West",
       "display_available_on": "Available Now",
       "display_price": "$2,754.00",
